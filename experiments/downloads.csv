@@ -1,0 +1,8 @@
+target,streams,received_bytes,seconds,completed,mbps
+Cloudflare,1,4214365,15.003501,no,2.25
+CacheFly,1,1128780,15.015628,no,0.60
+OVH,1,10485760,3.970439,yes,21.13
+Cloudflare,4,6847790,16.03,no,3.42
+OVH,1,1488368,16.003143,no,0.74
+Cloudflare,1,629982,9.006081,no,0.56
+OVH,1,10485760,2.9194,yes,28.73

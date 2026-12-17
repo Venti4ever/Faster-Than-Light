@@ -1,0 +1,5 @@
+node,sequence,status,time_starttransfer_ms
+BGP-13,1,204,394.533
+BGP-13,2,403,23.758
+BGP-13,3,204,418.644
+BGP-13,4,204,439.519
